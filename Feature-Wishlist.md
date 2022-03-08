@@ -12,11 +12,17 @@
 ## M
 * Shake to (re)connect to instrument (and maybe shake again to disconnect)
 * Tests running on github
+* Build artefacts created on github
 * Convert code to Kotlin
 * Dark mode
 * Onscreen mini console in graph view to report data updates etc.
 * Fun voice updates feature
 * More performance improvements for sketch view
+* Add device manuals to SexyTopo
+* Fix PocketTopo .txt export/import
+* Performance improvements for table view
+* Android Share tools to pass data around in e.g. email
+* Find source of cave symbols in SVG format
 
 ## L
 * Use of Android share facility to easily transfer surveys between phones / people
@@ -36,3 +42,4 @@
 * Simple download of surveys from online repos
 * Specify entrances with GPS and relate them in the sketch view
 * Export text as vectorised data
+* Make use of pointclouds from lidar / photogrammetry etc.
