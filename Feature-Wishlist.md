@@ -1,13 +1,15 @@
-# Some features I'd like to explore adding
+# Feature list
 
 ## S
 * Better font scaling (e.g. legend)
 * Extra data recorded for measurements (e.g. timestamp, temperature from Bric4 etc.)
+* Ability to rename a survey
 
 ## M
 * Shake to (re)connect to instrument (and maybe shake again to disconnect)
 * Tests running on github
 * Convert code to Kotlin
+* Dark mode
 * Onscreen mini console in graph view to report data updates etc.
 * Fun voice updates feature
 
